@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="142" viewBox="0 0 960 142" role="img" aria-labelledby="title desc">
+<title id="title">Ylong&#x27;s terminal</title><desc id="desc">$ whoami Ylong / Minecraft creator &amp; toolmaker $ make worlds, tools, and better workflows</desc>
+<style>text{font-family:Consolas,Menlo,monospace}</style>
+<rect x="0" y="0" width="960" height="142" fill="#0b1328" /><rect x="0" y="0" width="4" height="142" fill="#9ac878" /><rect x="24" y="18" width="7" height="7" fill="#edb86f" /><rect x="38" y="18" width="7" height="7" fill="#9ac878" /><rect x="52" y="18" width="7" height="7" fill="#7dc9c3" /><text x="80" y="25" font-size="12" fill="#aabdd1" >~/Ylong4004/workshop</text><g class="reveal"><text x="24" y="58" font-size="17" fill="#aabdd1" >$ whoami</text></g><g class="reveal"><text x="24" y="87" font-size="17" fill="#e8edf8" >Ylong / Minecraft creator &amp; toolmaker</text></g><g class="reveal"><text x="24" y="116" font-size="17" fill="#aabdd1" >$ make worlds, tools, and better workflows</text></g><rect x="928" y="114" width="8" height="12" fill="#9ac878" class="cursor"/>
+</svg>

@@ -1,0 +1,13 @@
+{
+  "name": "ylong-pixel-workshop-art-tools",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Optional lossless sprite export for Ylong's pixel workshop. Daily SVG generation uses Python only.",
+  "scripts": {
+    "sprites": "node scripts/export_sprites.cjs",
+    "check:motion": "node scripts/check_motion.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.65.2"
+  }
+}

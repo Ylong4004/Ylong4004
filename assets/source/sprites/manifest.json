@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "crops": [
+    {
+      "input": "fimel-studio-original.png",
+      "output": "fimel-wordmark.png",
+      "box": [
+        130,
+        490,
+        1000,
+        380
+      ]
+    },
+    {
+      "input": "pixel-workshop-night.png",
+      "output": "window-night.png",
+      "box": [
+        1300,
+        10,
+        350,
+        370
+      ]
+    },
+    {
+      "input": "pixel-workshop-day.png",
+      "output": "window-day.png",
+      "box": [
+        1300,
+        10,
+        350,
+        370
+      ]
+    },
+    {
+      "input": "pixel-workshop-night-typing.png",
+      "output": "typing-night.png",
+      "box": [
+        675,
+        610,
+        145,
+        105
+      ]
+    },
+    {
+      "input": "pixel-workshop-day-typing.png",
+      "output": "typing-day.png",
+      "box": [
+        675,
+        610,
+        145,
+        105
+      ]
+    }
+  ]
+}

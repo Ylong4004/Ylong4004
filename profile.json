@@ -1,0 +1,63 @@
+{
+  "username": "Ylong4004",
+  "name": "Ylong",
+  "tagline": "Minecraft worlds. Creator tools.",
+  "studio": {
+    "name": "Fimel Studio",
+    "github": "FimelStudio",
+    "website": "https://studiofimel.com"
+  },
+  "artwork": {
+    "night": "assets/source/pixel-workshop-night.png",
+    "day": "assets/source/pixel-workshop-day.png",
+    "logo": "assets/source/sprites/fimel-wordmark.png",
+    "logo_original": "assets/source/fimel-studio-original.png",
+    "window_night": "assets/source/sprites/window-night.png",
+    "window_day": "assets/source/sprites/window-day.png",
+    "typing_night": "assets/source/sprites/typing-night.png",
+    "typing_day": "assets/source/sprites/typing-day.png",
+    "typing_seconds": 1.8,
+    "day_night_seconds": 48,
+    "playhead_seconds": 8,
+    "logo_seconds": 12
+  },
+  "terminal": [
+    "$ whoami",
+    "Ylong / Minecraft creator & toolmaker",
+    "$ make worlds, tools, and better workflows"
+  ],
+  "palette": {
+    "forest": "#315d49",
+    "grass": "#9ac878",
+    "amber": "#edb86f",
+    "cyan": "#7dc9c3",
+    "wood": "#9c6949",
+    "ink": "#192d2b"
+  },
+  "projects": [
+    {
+      "id": "bbs-mcp",
+      "name": "BBS MCP",
+      "repo": "Ylong4004/bbs-mcp",
+      "kind": "animation",
+      "caption": "An AI-assisted animation workbench",
+      "tags": ["MCP", "keyframes", "bone control"]
+    },
+    {
+      "id": "simple-replay",
+      "name": "Simple Replay Datapack",
+      "repo": "Ylong4004/Simple-Replay-Datapack",
+      "kind": "replay",
+      "caption": "Record a moment. Play it back.",
+      "tags": ["datapack", "player frames", "playback"]
+    },
+    {
+      "id": "obj-cubizer",
+      "name": "Minecraft OBJ Cubizer",
+      "repo": "Ylong4004/minecraft_obj_cubizer",
+      "kind": "model",
+      "caption": "From builds to editable block models",
+      "tags": ["OBJ", "Blockbench", "structures"]
+    }
+  ]
+}
