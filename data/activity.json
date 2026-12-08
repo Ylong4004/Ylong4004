@@ -3,19 +3,15 @@
   "username": "Ylong4004",
   "status": "ok",
   "source": {
-    "kind": "github_public_calendar",
-    "url": "https://github.com/Ylong4004?tab=overview",
-    "calendar_urls": [
-      "https://github.com/users/Ylong4004/contributions?from=2025-01-01&to=2025-12-31",
-      "https://github.com/users/Ylong4004/contributions?from=2026-01-01&to=2026-12-31"
-    ]
+    "kind": "github_graphql",
+    "url": "https://github.com/Ylong4004?tab=overview"
   },
   "period": {
     "start": "2025-12-09",
     "end": "2026-12-08"
   },
-  "fetched_at": "2026-12-08T02:43:55Z",
-  "total_contributions": 211,
+  "fetched_at": "2026-12-08T04:19:49Z",
+  "total_contributions": 213,
   "days": [
     {
       "date": "2025-12-09",
@@ -1839,8 +1835,8 @@
     },
     {
       "date": "2026-12-08",
-      "count": 0,
-      "level": 0
+      "count": 2,
+      "level": 1
     }
   ]
 }
