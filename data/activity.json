@@ -7,17 +7,12 @@
     "url": "https://github.com/Ylong4004?tab=overview"
   },
   "period": {
-    "start": "2025-12-11",
-    "end": "2026-12-10"
+    "start": "2025-12-12",
+    "end": "2026-12-11"
   },
-  "fetched_at": "2026-12-10T16:57:12Z",
+  "fetched_at": "2026-12-11T18:20:11Z",
   "total_contributions": 221,
   "days": [
-    {
-      "date": "2025-12-11",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-12",
       "count": 0,
@@ -1837,6 +1832,11 @@
       "date": "2026-12-10",
       "count": 6,
       "level": 2
+    },
+    {
+      "date": "2026-12-11",
+      "count": 0,
+      "level": 0
     }
   ]
 }
